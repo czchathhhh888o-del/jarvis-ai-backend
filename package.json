@@ -1,0 +1,17 @@
+{
+  "name": "jarvis-ai-backend",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "main": "server.mjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^3.1.0",
+    "express": "^4.21.2"
+  }
+}
